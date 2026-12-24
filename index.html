@@ -5,7 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="Harsh Aggarwal — Computer Science Student, Full-Stack Developer & UI/UX Designer based in Ghaziabad, Uttar Pradesh.">
   <meta name="theme-color" content="#0b0d10">
+  <meta property="og:title" content="Harsh Aggarwal — Full-Stack Developer & UI/UX Designer">
+  <meta property="og:description" content="Personal portfolio featuring AI, full-stack web apps, and interactive DSA tooling.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aggarwalharsh0107.github.io/portfolio/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Harsh Aggarwal — Portfolio">
+  <meta name="twitter:description" content="CS Student, Full-Stack Developer & UI/UX Designer.">
+  <link rel="manifest" href="manifest.webmanifest">
   <title>Harsh Aggarwal — CS Student, Full-Stack Developer &amp; UI/UX Designer</title>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Harsh Aggarwal",
+    "url": "https://aggarwalharsh0107.github.io/portfolio/",
+    "jobTitle": "Computer Science Student & Full-Stack Developer",
+    "address": { "@type": "PostalAddress", "addressLocality": "Ghaziabad", "addressRegion": "Uttar Pradesh", "addressCountry": "IN" },
+    "sameAs": [
+      "https://github.com/aggarwalharsh0107",
+      "https://www.linkedin.com/in/harsh-aggarwal-4ba2aa372"
+    ]
+  }
+  </script>
 
   <!-- Inline SVG Favicon -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b0d10'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%235eead4' stroke-opacity='0.45' stroke-width='2'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='system-ui,sans-serif' font-size='28' font-weight='700' fill='%235eead4'%3EHA%3C/text%3E%3C/svg%3E">
@@ -15,7 +38,28 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/ambient.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/buttons.css">
+  <link rel="stylesheet" href="css/nav.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/filters.css">
+  <link rel="stylesheet" href="css/skills.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/contact.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/modal.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/theme-light.css">
+  <link rel="stylesheet" href="css/command-palette.css">
+  <link rel="stylesheet" href="css/resume.css">
+  <link rel="stylesheet" href="css/timeline.css">
+  <link rel="stylesheet" href="css/github-feed.css">
+  <link rel="stylesheet" href="css/search.css">
 </head>
 <body>
   <!-- Scroll progress bar -->
@@ -44,6 +88,8 @@
         <li><a href="#about" class="nav-link">About</a></li>
         <li><a href="#skills" class="nav-link">Skills</a></li>
         <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#timeline" class="nav-link">Journey</a></li>
+        <li><a href="#github-repos" class="nav-link">GitHub</a></li>
         <li><a href="#contact" class="nav-link">Contact</a></li>
         <li class="nav-cta-mobile">
           <a href="#contact" class="btn btn-primary btn-sm">Let's Talk</a>
@@ -51,6 +97,11 @@
       </ul>
 
       <div class="nav-actions">
+        <button type="button" class="cmd-trigger" data-open-cmd aria-label="Open command palette">
+          <span class="cmd-label">Quick Jump</span>
+          <span class="cmd-kbd">Ctrl K</span>
+        </button>
+        <button type="button" class="icon-btn" id="themeToggle" aria-label="Toggle color theme" title="Toggle light/dark theme">☀</button>
         <a href="#contact" class="btn btn-primary btn-sm nav-cta-desktop">Let's Talk</a>
         <button
           type="button"
@@ -107,6 +158,9 @@
             <a href="#contact" class="btn btn-ghost">
               <span>Get in Touch</span>
             </a>
+            <button type="button" class="btn btn-ghost" data-open-resume>
+              <span>View CV</span>
+            </button>
           </div>
 
           <div class="hero-socials reveal" data-delay="440">
@@ -533,13 +587,19 @@
         <div class="section-header reveal">
           <span class="section-tag"><span class="tag-index">03</span> Selected Work</span>
           <h2 class="section-title">Featured <span class="text-gradient">Projects</span></h2>
-          <p class="section-subtitle">Four projects spanning AI automation, intelligent interviewing, emergency coordination, and predictive flood modeling.</p>
+          <p class="section-subtitle">Projects spanning AI automation, intelligent interviewing, emergency coordination, flood prediction, and interactive algorithm visualization.</p>
         </div>
 
-        <div class="filter-bar reveal" data-delay="80" role="tablist" aria-label="Filter projects by category">
-          <button type="button" class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">All Work</button>
-          <button type="button" class="filter-btn" data-project-filter="ai" role="tab" aria-selected="false">AI &amp; ML</button>
-          <button type="button" class="filter-btn" data-project-filter="web" role="tab" aria-selected="false">Web Apps</button>
+        <div class="projects-toolbar reveal" data-delay="80">
+          <div class="filter-bar" role="tablist" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">All Work</button>
+            <button type="button" class="filter-btn" data-project-filter="ai" role="tab" aria-selected="false">AI &amp; ML</button>
+            <button type="button" class="filter-btn" data-project-filter="web" role="tab" aria-selected="false">Web Apps</button>
+          </div>
+          <div class="project-search-bar">
+            <input type="search" id="projectSearchInput" placeholder="Search projects or tech..." aria-label="Search projects">
+            <span class="search-count" id="projectSearchCount">5 shown</span>
+          </div>
         </div>
 
         <div class="projects-grid" id="projectsGrid">
@@ -706,6 +766,106 @@
               </div>
             </div>
           </article>
+
+          <!-- Project 5: DSA Visualizer -->
+          <article class="project-card reveal" data-project-category="web" data-project-id="dsa-visualizer">
+            <div class="project-preview preview-lexiva">
+              <div class="mock-window">
+                <div class="mock-top"><span></span><span></span><span></span></div>
+                <div style="display:flex;align-items:flex-end;gap:6px;height:110px;padding:10px 6px 4px;">
+                  <span style="flex:1;height:42%;background:#38bdf8;border-radius:3px;"></span>
+                  <span style="flex:1;height:78%;background:#f43f5e;border-radius:3px;"></span>
+                  <span style="flex:1;height:55%;background:#fbbf24;border-radius:3px;"></span>
+                  <span style="flex:1;height:90%;background:#5eead4;border-radius:3px;"></span>
+                  <span style="flex:1;height:64%;background:#34d399;border-radius:3px;"></span>
+                  <span style="flex:1;height:36%;background:#38bdf8;border-radius:3px;"></span>
+                  <span style="flex:1;height:82%;background:#5eead4;border-radius:3px;"></span>
+                </div>
+              </div>
+              <span class="project-badge">Web App · DSA</span>
+            </div>
+            <div class="project-body">
+              <h3>DSA Visualizer</h3>
+              <p>Interactive algorithm studio for sorting, pathfinding grids (BFS/DFS/Dijkstra/A*), Binary Search Trees, and graph algorithms with 30 unit tests and CI.</p>
+              <div class="tech-tags">
+                <span>ES Modules</span><span>Algorithms</span><span>Unit Tests</span>
+              </div>
+              <div class="project-footer">
+                <button type="button" class="link-btn" data-open-modal="dsa-visualizer">View Details</button>
+                <div class="project-links">
+                  <a href="https://github.com/aggarwalharsh0107/dsa-visualizer" target="_blank" rel="noopener noreferrer" aria-label="DSA Visualizer on GitHub">GitHub ↗</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <div class="projects-empty" id="projectsEmpty" hidden>
+            No matching projects found. Try clearing your search or switching category tabs.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== TIMELINE SECTION ===================== -->
+    <section class="section section-alt" id="timeline">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><span class="tag-index">04</span> Journey</span>
+          <h2 class="section-title">Education &amp; <span class="text-gradient">Milestones</span></h2>
+          <p class="section-subtitle">Highlights from academic study, hackathons, and hands-on engineering builds.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item reveal">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-period">2026</span>
+            <h3>Built Interactive DSA Visualizer</h3>
+            <p class="timeline-org">Open Source · GitHub</p>
+            <p>Engineered a modular, zero-dependency algorithm studio covering sorting, pathfinding, BSTs, and graphs with 30 automated Node.js unit tests and GitHub Actions CI.</p>
+          </article>
+          <article class="timeline-item reveal" data-delay="80">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-period">2025 – 2026</span>
+            <h3>AI &amp; Full-Stack Project Suite</h3>
+            <p class="timeline-org">LexivaRank · INTERVEXA · ResQGrid · SANKET</p>
+            <p>Shipped projects across AI resume ranking, automated interview agents, dual-dashboard emergency coordination, and flood forecasting with live meteorological APIs.</p>
+          </article>
+          <article class="timeline-item reveal" data-delay="140">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-period">Hackathon</span>
+            <h3>Team Curious Coders (SAH 2.0)</h3>
+            <p class="timeline-org">Collaborative Engineering</p>
+            <p>Collaborated in a fast-paced hackathon environment shipping responsive web interfaces and integrating team contributions via Git &amp; GitHub.</p>
+          </article>
+          <article class="timeline-item reveal" data-delay="200">
+            <span class="timeline-dot" aria-hidden="true"></span>
+            <span class="timeline-period">Ongoing</span>
+            <h3>Computer Science Undergraduate</h3>
+            <p class="timeline-org">Ghaziabad, Uttar Pradesh</p>
+            <p>Focused on Data Structures &amp; Algorithms in C++, Full-Stack Web Development (MERN + SQL), and clean UI/UX design principles.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== LIVE GITHUB REPOS ===================== -->
+    <section class="section" id="github-repos">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag"><span class="tag-index">05</span> Open Source</span>
+          <h2 class="section-title">Live GitHub <span class="text-gradient">Repositories</span></h2>
+          <p class="section-subtitle">Automatically synced from github.com/aggarwalharsh0107 with graceful offline fallback.</p>
+        </div>
+
+        <div class="gh-controls reveal" data-delay="80">
+          <div class="filter-bar" id="ghLangFilters" role="tablist" aria-label="Filter repositories by language" style="margin-bottom:0;"></div>
+          <span class="gh-status" id="ghFeedStatus">Loading repositories...</span>
+        </div>
+
+        <div class="gh-grid" id="githubReposGrid">
+          <div class="gh-skeleton"></div>
+          <div class="gh-skeleton"></div>
+          <div class="gh-skeleton"></div>
         </div>
       </div>
     </section>
@@ -714,7 +874,7 @@
     <section class="section section-alt" id="contact">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-tag"><span class="tag-index">04</span> Contact</span>
+          <span class="section-tag"><span class="tag-index">06</span> Contact</span>
           <h2 class="section-title">Let's build something <span class="text-gradient">great together</span></h2>
           <p class="section-subtitle">Have a project in mind, a role to discuss, or just want to say hello? My inbox is always open.</p>
         </div>
@@ -816,6 +976,9 @@
       </div>
 
       <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg class="progress-ring" viewBox="0 0 48 48" aria-hidden="true">
+          <circle id="progressRingCircle" cx="24" cy="24" r="22"></circle>
+        </svg>
         <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <path d="m18 15-6-6-6 6"></path>
         </svg>
@@ -853,9 +1016,71 @@
     </div>
   </div>
 
+  <!-- ===================== RESUME / CV MODAL ===================== -->
+  <div class="modal-backdrop" id="resumeModal" role="dialog" aria-modal="true" aria-labelledby="resumeTitle" hidden>
+    <div class="modal-panel resume-panel">
+      <button type="button" class="modal-close" id="resumeClose" aria-label="Close resume modal">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M18 6 6 18"></path>
+          <path d="m6 6 12 12"></path>
+        </svg>
+      </button>
+
+      <div class="resume-sheet">
+        <div class="resume-header">
+          <h3 id="resumeTitle">Harsh Aggarwal</h3>
+          <div class="resume-meta">
+            <span>Ghaziabad, Uttar Pradesh</span>
+            <span>+91 8865880702</span>
+            <span>github.com/aggarwalharsh0107</span>
+          </div>
+        </div>
+        <div class="resume-block">
+          <h4>Summary</h4>
+          <p>Computer Science student specializing in Full-Stack Web Development (MERN + SQL), UI/UX Design, and Data Structures &amp; Algorithms in C++.</p>
+        </div>
+        <div class="resume-block">
+          <h4>Technical Skills</h4>
+          <p>HTML5 · CSS3 · JavaScript (ES6+) · React · Node.js · Express · SQL · MongoDB · C++ (DSA) · Git &amp; GitHub · REST APIs · UI/UX Design</p>
+        </div>
+        <div class="resume-block">
+          <h4>Selected Projects</h4>
+          <ul>
+            <li><strong>DSA Visualizer</strong> — Interactive Sorting, Pathfinding, BST &amp; Graph studio with 30 unit tests and GitHub Actions CI.</li>
+            <li><strong>LexivaRank</strong> — Automated AI resume parser and domain-specific candidate ranking system.</li>
+            <li><strong>INTERVEXA</strong> — Automated AI interview agent extracting skills from resumes to ask tailored questions.</li>
+            <li><strong>ResQGrid</strong> — Dual-dashboard people-finder web application built for fast coordination.</li>
+            <li><strong>SANKET</strong> — AI flood prediction model trained on 5M records with Open-Meteo and Geoapify APIs.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary btn-sm" id="resumePrintBtn">Print / Save as PDF</button>
+        <a href="https://github.com/aggarwalharsh0107" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-sm">GitHub Profile</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== COMMAND PALETTE (CTRL+K) ===================== -->
+  <div class="cmd-backdrop" id="cmdPalette" role="dialog" aria-modal="true" aria-label="Command palette" hidden>
+    <div class="cmd-panel">
+      <div class="cmd-search-row">
+        <span aria-hidden="true">⌘</span>
+        <input type="text" id="cmdInput" placeholder="Jump to section, open project, toggle theme..." autocomplete="off">
+        <span class="cmd-kbd">ESC</span>
+      </div>
+      <div class="cmd-list" id="cmdList"></div>
+      <div class="cmd-footer">
+        <span>↑↓ Navigate · Enter Select</span>
+        <span>Ctrl+K / Cmd+K</span>
+      </div>
+    </div>
+  </div>
+
   <!-- Toast Notification -->
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="script.js"></script>
+  <script type="module" src="js/main.js"></script>
 </body>
 </html>
