@@ -1,0 +1,97 @@
+/* ================= Resume Preview & Print Styles ================= */
+
+.resume-panel {
+  max-width: 720px;
+}
+
+.resume-sheet {
+  padding: 8px 0 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.resume-header {
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 14px;
+}
+
+.resume-header h3 {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  padding-right: 40px;
+  margin-bottom: 4px;
+}
+
+.resume-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+
+.resume-block h4 {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.resume-block p,
+.resume-block li {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.resume-block ul {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 16px;
+  list-style: disc;
+}
+
+@media print {
+  body {
+    background: #fff !important;
+    color: #111 !important;
+  }
+
+  .site-header,
+  .ambient-bg,
+  .scroll-progress,
+  .hero-canvas,
+  .scroll-indicator,
+  .cmd-backdrop,
+  .toast,
+  .back-to-top,
+  .filter-bar,
+  .project-search-bar,
+  .contact-form,
+  .modal-close,
+  .modal-actions {
+    display: none !important;
+  }
+
+  .section {
+    padding: 24px 0 !important;
+    break-inside: avoid;
+  }
+
+  .modal-backdrop.open {
+    position: static !important;
+    background: #fff !important;
+    padding: 0 !important;
+  }
+
+  .modal-panel {
+    box-shadow: none !important;
+    border: none !important;
+    max-width: 100% !important;
+    background: #fff !important;
+    color: #111 !important;
+  }
+}
