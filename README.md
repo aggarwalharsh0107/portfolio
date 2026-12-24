@@ -1,20 +1,23 @@
-# Personal Portfolio Website
+# Personal Portfolio Website — Harsh Aggarwal
 
-A modern, responsive dark-theme personal portfolio built with vanilla **HTML**, **CSS**, and **JavaScript**—no build step or dependencies required.
+A modern, responsive, modular personal portfolio built with vanilla **HTML5**, **CSS3**, and **ES Modules**—zero build step or npm dependencies required.
 
-## Files
+## Features
 
-- `index.html` — Semantic page structure (Navigation, Hero, About, Skills, Projects, Contact, Footer, and Project Modal)
-- `styles.css` — Dark theme design tokens, glassmorphic cards, responsive layouts, custom project previews, and animations
-- `script.js` — Smooth scroll progress, mobile menu, active nav spy, typing effect, particle canvas, card tilt/spotlight, scroll reveals, animated counters/bars, category filters, case-study modal, copy-to-clipboard email, and form validation
+- **Dark / Light Theme Toggle** — Persisted in `localStorage` with crisp palettes for both modes.
+- **Command Palette (`Ctrl+K` / `Cmd+K`)** — Quick-jump to any section, open project case studies, toggle theme, preview CV, copy phone, or open external links.
+- **Live GitHub Repositories Feed** — Dynamically fetches public repos from `api.github.com/users/aggarwalharsh0107/repos` with language filter pills and graceful offline fallback.
+- **Project Search & Category Filters** — Instant search across titles, summaries, and tech tags with live match counter.
+- **Featured Case Studies** — LexivaRank, INTERVEXA, ResQGrid, SANKET, and **DSA Visualizer**.
+- **Journey & Milestones Timeline** — Highlights academic progress, hackathons, and major engineering builds.
+- **Interactive Resume / CV Preview Modal** — Print-ready layout (`@media print`) to save directly as PDF.
+- **Scroll Progress Ring, Particle Canvas & 3D Tilt** — Respects `prefers-reduced-motion`.
+- **SEO & Accessibility** — Open Graph / Twitter metadata, JSON-LD `Person` schema, `manifest.webmanifest`, `robots.txt`, and `sitemap.xml`.
+- **CI & GitHub Pages Workflows** — Automated JS syntax check (`.github/workflows/ci.yml`) and Pages deployment (`.github/workflows/pages.yml`).
 
 ## Run Locally
 
-### Option 1: Open directly
-Double-click `index.html` to open it in any modern browser.
-
-### Option 2: Run with a local server (recommended)
-From this folder:
+Because the site uses ES Modules, serve it with a local HTTP server:
 
 ```bash
 # Using Python
@@ -25,10 +28,3 @@ npx serve .
 ```
 
 Then visit `http://localhost:8000`.
-
-## Customize
-
-1. **Name, bio, contact & links**: Search for `Harsh Aggarwal` and `+91 8865880702` in `index.html` (and update the `HA` monogram badge).
-2. **Colors & fonts**: Edit the CSS custom properties inside `:root` at the top of `styles.css`.
-3. **Typing roles & project case studies**: Update the `roles` array and `PROJECT_DATA` object in `script.js`.
-4. **Contact form backend**: Replace the simulated submit handler in `script.js` with a service such as Formspree, Web3Forms, or your own API endpoint.
