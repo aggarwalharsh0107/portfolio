@@ -2264,6 +2264,10 @@ ul {
   padding-top: 8px;
 }
 
+.modal-actions .btn[hidden] {
+  display: none;
+}
+
 /* ================= Toast ================= */
 
 .toast {
