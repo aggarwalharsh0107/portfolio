@@ -1,0 +1,9 @@
+{
+  "name": "Harsh Aggarwal — Portfolio",
+  "short_name": "Harsh CV",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b0d10",
+  "theme_color": "#0b0d10",
+  "description": "Personal portfolio of Harsh Aggarwal — Computer Science Student, Full-Stack Developer & UI/UX Designer."
+}
