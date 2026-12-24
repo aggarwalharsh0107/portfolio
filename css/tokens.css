@@ -1,0 +1,49 @@
+﻿/* =========================================================
+   Portfolio Design System â€” Dark Editorial Theme
+   Customize colors & typography easily inside :root
+   ========================================================= */
+
+:root {
+  /* Core Palette */
+  --bg: #0b0d10;
+  --bg-alt: #0f1217;
+  --surface: rgba(20, 24, 31, 0.78);
+  --surface-solid: #14181f;
+  --surface-elevated: #191e27;
+
+  /* Borders */
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --border-accent: rgba(94, 234, 212, 0.38);
+
+  /* Text */
+  --text: #f3f4f6;
+  --text-secondary: #c5cbd6;
+  --text-muted: #8b94a4;
+
+  /* Accent */
+  --accent: #5eead4;
+  --accent-2: #38bdf8;
+  --accent-glow: rgba(94, 234, 212, 0.18);
+  --amber: #fbbf24;
+  --danger: #f87171;
+  --success: #4ade80;
+
+  /* Typography */
+  --font-display: "Space Grotesk", system-ui, -apple-system, sans-serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing & Sizing */
+  --container: 1140px;
+  --header-h: 76px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --shadow-lg: 0 24px 60px -18px rgba(0, 0, 0, 0.65);
+}
+
