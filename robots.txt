@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aggarwalharsh0107.github.io/portfolio/sitemap.xml
